@@ -88,7 +88,7 @@ I'm an **AI & Machine Learning Engineer** passionate about building intelligent,
 <tr>
 <td width="50%">
 
-**🔍 [CodeXray](https://github.com/manyaprakash31)** — AI-Powered Code Analysis & Debugging
+**🔍 CodeXray** — AI-Powered Code Analysis & Debugging
 LLM-powered platform for code analysis, semantic bug detection, code summarization, and automated code generation.
 `Python` `Django` `LangChain` `Ollama` `Groq API`
 
